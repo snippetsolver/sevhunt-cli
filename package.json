@@ -1,0 +1,52 @@
+{
+  "name": "@sevhunt/cli",
+  "version": "0.0.1",
+  "description": "A local CLI for using SevHunt",
+  "homepage": "https://github.com/snippetsolver/sevhunt-cli#readme",
+  "bugs": {
+    "url": "https://github.com/snippetsolver/sevhunt-cli/issues"
+  },
+  "license": "AGPL-3.0-only",
+  "author": "Sam Mortenson (sam@snippetsolver.com)",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/snippetsolver/sevhunt-cli.git"
+  },
+  "bin": {
+    "sevhunt": "./cli.mjs"
+  },
+  "files": [
+    "cli.mjs",
+    "index.ts",
+    "encryption.ts",
+    "openapi.d.ts"
+  ],
+  "type": "module",
+  "scripts": {
+    "cli": "node index.ts",
+    "lint": "oxlint",
+    "lint:fix": "oxlint --fix",
+    "fmt": "oxfmt",
+    "fmt:check": "oxfmt --check",
+    "typecheck": "tsc -p .",
+    "ci": "npm run lint && npm run fmt:check && npm run typecheck"
+  },
+  "dependencies": {
+    "@commander-js/extra-typings": "^15.1.0",
+    "@napi-rs/keyring": "^1.3.0",
+    "amaro": "^1.3.0",
+    "cli-table3": "^0.6.5",
+    "commander": "^15.0.0",
+    "inquirer": "^14.0.2",
+    "openapi-fetch": "^0.17.0"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.11",
+    "oxfmt": "^0.82.0",
+    "oxlint": "^1.97.0",
+    "typescript": "^7.0.2"
+  },
+  "engines": {
+    "node": "^22.18.0 || >=23.6.0"
+  }
+}
